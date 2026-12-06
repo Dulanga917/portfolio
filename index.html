@@ -1,459 +1,690 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dulanga Aththanayake | IT Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Dulanga Aththanayake | IT Undergraduate · Full-Stack & Mobile Developer</title>
+  <meta name="description" content="Portfolio of Dulanga Aththanayake — final-year BSc (Hons) IT student at Horizon Campus, Sri Lanka. Full-stack, mobile, and AI projects including HerbalClinic, MMC systems, and more.">
+  <meta name="author" content="Dulanga Aththanayake">
+  <meta name="keywords" content="Dulanga Aththanayake, portfolio, Horizon Campus, React Native, full-stack, mobile developer, Sri Lanka, IT undergraduate">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dulanga Aththanayake | Full-Stack & Mobile Developer">
+  <meta property="og:description" content="Final-year BSc (Hons) IT student building web, mobile, and AI solutions. View projects, experience, and get in touch.">
+  <meta property="og:url" content="https://dulanga917.github.io/portfolio/">
+  <meta property="og:image" content="https://dulanga917.github.io/portfolio/images/profile1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dulanga Aththanayake | Portfolio">
+  <meta name="twitter:description" content="IT Undergraduate · Full-Stack & Mobile Developer — Horizon Campus, Sri Lanka.">
+  <meta name="twitter:image" content="https://dulanga917.github.io/portfolio/images/profile1.jpg">
+
+  <link rel="canonical" href="https://dulanga917.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/profile1.jpg">
+
+  <!-- Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <span class="logo-text">Dulanga<span class="highlight">.</span></span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link active">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+  <!-- ========== Sticky navbar ========== -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Primary">
+      <div class="container nav-inner">
+        <a href="#home" class="logo" aria-label="Dulanga home">Dulanga<span>.</span></a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#credentials" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+            <i class="fas fa-sun icon-sun" aria-hidden="true"></i>
+            <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
         </div>
+      </div>
     </nav>
+  </header>
 
-    <!-- Home Section -->
-    <section id="home" class="home-section">
-        <div class="container">
-            <div class="home-content">
-                <div class="home-text">
-                    <h1 class="greeting">Hello, I'm</h1>
-                    <h2 class="name">Dulanga Aththanayake</h2>
-                    <p class="tagline">
-                        <span class="typing-text"></span>
-                        <span class="cursor">|</span>
-                    </p>
-                    <p class="description">
-                        Passionate IT student crafting innovative digital solutions. 
-                        Transforming ideas into reality through code and creativity.
-                    </p>
-                    <div class="cta-buttons">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/Dulanga917" target="_blank" class="social-icon">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/dulanga-aththanayake-20aa0236b/" target="_blank" class="social-icon">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://wa.me/94766424917" target="_blank" class="social-icon">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="mailto:amsdulanga@gmail.com" class="social-icon">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="home-image">
-                    <div class="image-container">
-                        <img src="images/profile1.jpg" alt="Dulanga Aththanayake" class="profile-img">
-                        <div class="image-bg"></div>
-                    </div>
-                </div>
-            </div>
+  <main>
+    <!-- ========== 1. Hero ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker"><i class="fas fa-code" aria-hidden="true"></i> Available for internships &amp; freelance</span>
+          <h1 class="hero-name">Dulanga Aththanayake</h1>
+          <p class="hero-role">
+            <span class="sr-only">IT Undergraduate | Full-Stack &amp; Mobile Developer</span>
+            <span id="typing-text" aria-hidden="true"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-tagline">
+            Final-year BSc (Hons) IT student at Horizon Campus. I build practical web, mobile, and AI-assisted tools that solve real operational problems.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="cv.pdf" class="btn btn-secondary" download>Download CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact</a>
+          </div>
+          <div class="social-row" aria-label="Social links">
+            <a class="social-link" href="https://github.com/Dulanga917" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/dulanga-aththanayake-20aa0236b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a class="social-link" href="https://wa.me/94766424917" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a class="social-link" href="mailto:amsdulanga@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
         </div>
-        <div class="floating-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
+
+        <div class="hero-photo">
+          <img id="profile-img" src="images/profile1.jpg" alt="Portrait of Dulanga Aththanayake" width="400" height="400" fetchpriority="high">
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="about-description">
-                        Hi, I'm undergraduate student pursuing a BSc (Hons) in Information Technology at Horizon Campus. I’m passionate about building innovative and efficient digital solutions that blend creativity with technology.
-                        My experience spans across web and mobile app development, cloud computing, and system administration. I’ve developed projects such as a GPA Calculator web app, a weather application using the OpenWeatherMap API, and a restaurant website showcasing modern web design and interactivity.
-I                       ’m continuously learning about cloud architecture, DevOps automation, and multicloud networking, having recently earned the Aviatrix Certified Engineer – Multicloud Network Associate certification.
-                    </p>
-                    <p class="about-description">
-                        Currently pursuing my degree in Information Technology, I specialize in 
-                        web development, software engineering, and database management. I believe 
-                        in continuous learning and staying updated with the latest technologies 
-                        to deliver cutting-edge solutions.
-                    </p>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <h3 class="stat-number">20+</h3>
-                            <p class="stat-label">Projects Completed</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3 class="stat-number">10+</h3>
-                            <p class="stat-label">Technologies Mastered</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3 class="stat-number">3+</h3>
-                            <p class="stat-label">Years Experience</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-skills-preview">
-                    <div class="skill-card">
-                        <i class="fas fa-code"></i>
-                        <h3>Web Development</h3>
-                        <p>Creating responsive and dynamic web applications</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-database"></i>
-                        <h3>Database Design</h3>
-                        <p>Efficient data modeling and management</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-mobile-alt"></i>
-                        <h3>Mobile Apps</h3>
-                        <p>Building cross-platform mobile solutions</p>
-                    </div>
-                </div>
-            </div>
+    <!-- ========== 2. About ========== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About</span>
+          <h2 class="section-title">Focused on shipping useful software</h2>
+          <p class="section-lead">Clear communication, solid engineering habits, and systems that people actually use.</p>
         </div>
+
+        <div class="about-grid">
+          <article class="about-copy glass reveal">
+            <p>
+              I'm Dulanga Aththanayake, a final-year BSc (Hons) Information Technology student at Horizon Campus, Sri Lanka.
+              I work across full-stack web, React Native mobile, and applied AI — from in-browser ML demos to production-facing task and asset systems.
+            </p>
+            <p>
+              Recent work includes industrial training at the Department of Government Information and an IT Division role at Makumbura Multimodal Center,
+              where I help build tools for day-to-day operations. I care about clean UX, maintainable code, and learning by shipping.
+            </p>
+          </article>
+
+          <aside class="facts" aria-label="Quick facts">
+            <div class="fact glass reveal reveal-delay-1">
+              <h3>Location</h3>
+              <p>Sri Lanka</p>
+            </div>
+            <div class="fact glass reveal reveal-delay-2">
+              <h3>Degree</h3>
+              <p>BSc (Hons) IT — Horizon Campus</p>
+            </div>
+            <div class="fact glass reveal reveal-delay-3">
+              <h3>Interests</h3>
+              <p>Full-stack, mobile apps, cloud, applied AI/ML</p>
+            </div>
+          </aside>
+        </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3 class="category-title">Frontend</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React Native</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-bootstrap"></i>
-                            <span>Bootstrap</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3 class="category-title">Backend</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-java"></i>
-                            <span>Java</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-php"></i>
-                            <span>PHP</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3 class="category-title">Database & Tools</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-google cloud"></i>
-                            <span>google cloud</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ========== 3. Skills ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Tools I use day to day</h2>
+          <p class="section-lead">Grouped by focus area — badges, not progress bars.</p>
         </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass reveal">
+            <h3><i class="fas fa-desktop" aria-hidden="true"></i> Frontend</h3>
+            <div class="badge-row">
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">React Native</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">Bootstrap</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass reveal reveal-delay-1">
+            <h3><i class="fas fa-server" aria-hidden="true"></i> Backend</h3>
+            <div class="badge-row">
+              <span class="badge">Node.js</span>
+              <span class="badge">Python</span>
+              <span class="badge">Java</span>
+              <span class="badge">PHP</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass reveal reveal-delay-2">
+            <h3><i class="fas fa-cloud" aria-hidden="true"></i> Database &amp; Cloud</h3>
+            <div class="badge-row">
+              <span class="badge">MySQL</span>
+              <span class="badge">MongoDB</span>
+              <span class="badge">Firebase</span>
+              <span class="badge">Google Cloud</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass reveal">
+            <h3><i class="fas fa-wrench" aria-hidden="true"></i> Tools</h3>
+            <div class="badge-row">
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+              <span class="badge">VS Code</span>
+              <span class="badge">Cursor</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass reveal reveal-delay-1">
+            <h3><i class="fas fa-brain" aria-hidden="true"></i> AI / ML</h3>
+            <div class="badge-row">
+              <span class="badge">TensorFlow Lite</span>
+              <span class="badge">CNN models (Google Colab)</span>
+              <span class="badge">Gemini API</span>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-      <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images\era.jpg" alt="E.R.A" class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-calculator"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="https://github.com/Dulanga917/GPA-calculator.git" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">GPA Calculator</h3>
-                        <p class="project-description">
-                            A comprehensive GPA calculation tool designed for students to track 
-                            and calculate their academic performance efficiently.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Android</span>
-                            <span class="tag">Java</span>
-                            <span class="tag">Mobile</span>
-                        </div>
-                    </div>
-                    
-                         
-                </div>
-
-                <div class="project-card">
-                     
-                    <div class="project-image">
-                        <img src="images\2.jpg" alt="E.R.A" class="project-image">
-                        <div class="project-overlay">
-                            <a href="https://github.com/Dulanga917/Selenium" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Selenium</h3>
-                        <p class="project-description">
-                            Collaborative project management tool with real-time updates, 
-                            team collaboration, and progress tracking features.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Vue.js</span>
-                            <span class="tag">Firebase</span>
-                            <span class="tag">CSS3</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images\3.jpg" alt="E.R.A" class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="https://github.com/Dulanga917/weather-app.git" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">weather App</h3>
-                        <p class="project-description">
-                            Educational platform for online courses with video streaming, 
-                            quizzes, and student progress analytics.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">PHP</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images\4.jpg" alt="E.R.A" class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="https://github.com/Dulanga917/house-prediction.git" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Data Visualization Dashboard</h3>
-                        <p class="project-description">
-                            Interactive analytics dashboard with real-time data processing 
-                            and beautiful chart visualizations.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">D3.js</span>
-                            <span class="tag">Flask</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-mobile-alt"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Fitness Tracking App</h3>
-                        <p class="project-description">
-                            Mobile application for tracking workouts, nutrition, and 
-                            health metrics with social features.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">React Native</span>
-                            <span class="tag">Redux</span>
-                            <span class="tag">API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">AI Chatbot Assistant</h3>
-                        <p class="project-description">
-                            Intelligent chatbot with natural language processing for 
-                            customer service automation and support.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">NLP</span>
-                            <span class="tag">TensorFlow</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ========== 4. Experience ========== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title">Where I've been building</h2>
+          <p class="section-lead">Industrial training and hands-on IT systems work.</p>
         </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass reveal">
+            <div class="timeline-meta">
+              <span class="org">Makumbura Multimodal Center (MMCK)</span>
+              <span class="role">IT Division</span>
+              <span class="date">Oct 2026 – Present</span>
+            </div>
+            <p>
+              Building and supporting an IT asset and task management system for the division —
+              covering tasks, checklists, asset register workflows, and day-to-day operational tooling.
+            </p>
+          </article>
+
+          <article class="timeline-item glass reveal reveal-delay-1">
+            <div class="timeline-meta">
+              <span class="org">Department of Government Information (DGI), Colombo</span>
+              <span class="role">Industrial Training · ID &amp; IT Departments</span>
+              <span class="date">Jan 2026 – Jul 2026</span>
+            </div>
+            <p>
+              Delivered an AI Background Removal web app and a trilingual (Sinhala / Tamil / English)
+              Billing Management System prototype for administrative workflows.
+            </p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Work Together</h3>
-                    <p>
-                        I'm always interested in hearing about new projects and opportunities. 
-                        Whether you have a question or just want to say hi, feel free to reach out!
-                    </p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>amsdulanga@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+94 766424917</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Sri Lanka</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-            </div>
+    <!-- ========== 5. Featured Projects ========== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured work</h2>
+          <p class="section-lead">10 shipped and in-progress projects across mobile, web, and AI.</p>
         </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- HerbalClinic -->
+          <article
+            class="project-card glass reveal"
+            tabindex="0"
+            role="button"
+            data-category="mobile ai"
+            data-title="HerbalClinic"
+            data-description="React Native + TypeScript Ayurvedic app with four AI modules, bilingual EN/SI support, offline chatbot, and Firebase."
+            data-details="Final-year project: a React Native + TypeScript Ayurvedic clinic app with four AI modules — dosha / skin-type classification (MobileNet CNN), skin-issue classification, herbal recommendations, and meditation guidance. Bilingual English/Sinhala, offline chatbot, and Firebase backend."
+            data-tags="React Native,TypeScript,Firebase,TensorFlow Lite,CNN"
+            data-image="images/projects/herbalclinic.jpg"
+            data-live=""
+            data-github="https://github.com/Dulanga917"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/herbalclinic.jpg" alt="HerbalClinic app preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>HerbalClinic</h3>
+              <p>React Native Ayurvedic app with 4 AI modules, bilingual EN/SI, offline chatbot, and Firebase. Final-year project.</p>
+              <div class="tag-row">
+                <span class="tag">React Native</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">AI</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- MMC IT Task Management -->
+          <article
+            class="project-card glass reveal reveal-delay-1"
+            tabindex="0"
+            role="button"
+            data-category="web"
+            data-title="MMC IT Task Management System"
+            data-description="Tasks, checklists, asset register, store inventory, roles, and reports for MMCK IT Division."
+            data-details="IT task and asset management system for Makumbura Multimodal Center IT Division. Includes task tracking, checklists, asset register, store inventory, role-based access, and reporting. Built over roughly two months; live at snipe-it.mmck.lk."
+            data-tags="Web,Assets,Tasks,Roles,Reports"
+            data-image="images/projects/mmc-task.jpg"
+            data-live="https://snipe-it.mmck.lk"
+            data-github=""
+          >
+            <div class="project-thumb">
+              <img src="images/projects/mmc-task.jpg" alt="MMC IT Task Management System preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>MMC IT Task Management System</h3>
+              <p>Tasks, checklists, asset register, store inventory, roles, and reports — ~2 months of build work.</p>
+              <div class="tag-row">
+                <span class="tag">Web</span>
+                <span class="tag">Assets</span>
+                <span class="tag">Reports</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://snipe-it.mmck.lk" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- MMC Job Card Dashboard -->
+          <article
+            class="project-card glass reveal reveal-delay-2"
+            tabindex="0"
+            role="button"
+            data-category="web"
+            data-title="MMC Job Card Dashboard"
+            data-description="Job card entry, Excel import, dashboards, and reports for multimodal center operations."
+            data-details="Job card dashboard for MMC operations: structured job card entry, Excel import, operational dashboards, and reporting views for day-to-day workshop / IT workflows."
+            data-tags="Dashboard,Excel,Reports,Web"
+            data-image="images/projects/mmc-jobcard.jpg"
+            data-live=""
+            data-github=""
+          >
+            <div class="project-thumb">
+              <img src="images/projects/mmc-jobcard.jpg" alt="MMC Job Card Dashboard preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>MMC Job Card Dashboard</h3>
+              <p>Job card entry, Excel import, and dashboards/reports for multimodal center operations.</p>
+              <div class="tag-row">
+                <span class="tag">Dashboard</span>
+                <span class="tag">Excel</span>
+                <span class="tag">Web</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- NexCore -->
+          <article
+            class="project-card glass reveal"
+            tabindex="0"
+            role="button"
+            data-category="web"
+            data-title="NexCore"
+            data-description="Dark IT agency site on Firebase Hosting with Firestore contact form, Google Auth, and admin."
+            data-details="NexCore is a dark-themed IT agency marketing site hosted on Firebase Hosting. Contact submissions go to Firestore; Google Authentication backs an admin area for managing inquiries."
+            data-tags="Firebase,Firestore,Google Auth,Hosting"
+            data-image="images/projects/nexcore.jpg"
+            data-live="https://nexcore-website-2026.web.app"
+            data-github=""
+          >
+            <div class="project-thumb">
+              <img src="images/projects/nexcore.jpg" alt="NexCore website preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>NexCore</h3>
+              <p>Dark IT agency site on Firebase Hosting with Firestore contact, Google Auth, and admin.</p>
+              <div class="tag-row">
+                <span class="tag">Firebase</span>
+                <span class="tag">Firestore</span>
+                <span class="tag">Auth</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://nexcore-website-2026.web.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI Background Removal -->
+          <article
+            class="project-card glass reveal reveal-delay-1"
+            tabindex="0"
+            role="button"
+            data-category="web ai"
+            data-title="AI Background Removal"
+            data-description="In-browser U²-Net + ONNX background removal for JPG, PNG, WEBP, and BMP."
+            data-details="Browser-based background removal using U²-Net exported to ONNX. Runs client-side and supports JPG, PNG, WEBP, and BMP uploads. Built during DGI industrial training."
+            data-tags="U²-Net,ONNX,JavaScript,AI"
+            data-image="images/projects/bg-removal.jpg"
+            data-live="https://dulanga917.github.io/BG-Removed-/"
+            data-github="https://github.com/Dulanga917/BG-Removed-"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/bg-removal.jpg" alt="AI Background Removal preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>AI Background Removal</h3>
+              <p>In-browser U²-Net + ONNX removal for JPG, PNG, WEBP, and BMP images.</p>
+              <div class="tag-row">
+                <span class="tag">ONNX</span>
+                <span class="tag">U²-Net</span>
+                <span class="tag">AI</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-primary" href="https://dulanga917.github.io/BG-Removed-/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917/BG-Removed-" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- DGI Billing -->
+          <article
+            class="project-card glass reveal reveal-delay-2"
+            tabindex="0"
+            role="button"
+            data-category="web"
+            data-title="DGI Billing Management System"
+            data-description="Trilingual billing prototype with Admin, Sales Assistant, and Stock Keeper roles."
+            data-details="Trilingual (Sinhala / Tamil / English) billing management prototype built for DGI workflows. Role-based views for Admin, Sales Assistant, and Stock Keeper covering billing and stock-related flows."
+            data-tags="Billing,Trilingual,Roles,Web"
+            data-image="images/projects/dgi-billing.jpg"
+            data-live=""
+            data-github=""
+          >
+            <div class="project-thumb">
+              <img src="images/projects/dgi-billing.jpg" alt="DGI Billing Management System preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>DGI Billing Management System</h3>
+              <p>Trilingual billing prototype with Admin, Sales Assistant, and Stock Keeper roles.</p>
+              <div class="tag-row">
+                <span class="tag">Billing</span>
+                <span class="tag">SI/TA/EN</span>
+                <span class="tag">Web</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- GPA Calculator -->
+          <article
+            class="project-card glass reveal"
+            tabindex="0"
+            role="button"
+            data-category="web mobile"
+            data-title="GPA Calculator"
+            data-description="GPA calculator available as a web app and Android / Flutter client for students."
+            data-details="Student-focused GPA calculator offered as a web experience and Android/Flutter client to track academic performance quickly."
+            data-tags="Web,Android,Flutter,GPA"
+            data-image="images/projects/gpa-calculator.jpg"
+            data-live=""
+            data-github="https://github.com/Dulanga917/GPA-calculator"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/gpa-calculator.jpg" alt="GPA Calculator preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>GPA Calculator</h3>
+              <p>Web + Android/Flutter GPA calculator for tracking academic performance.</p>
+              <div class="tag-row">
+                <span class="tag">Flutter</span>
+                <span class="tag">Android</span>
+                <span class="tag">Web</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917/GPA-calculator" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Weather App -->
+          <article
+            class="project-card glass reveal reveal-delay-1"
+            tabindex="0"
+            role="button"
+            data-category="web mobile"
+            data-title="Weather App"
+            data-description="Weather lookup client powered by the OpenWeatherMap API."
+            data-details="Simple weather application that fetches current conditions via the OpenWeatherMap API and presents them in a clean UI."
+            data-tags="OpenWeatherMap,API,JavaScript"
+            data-image="images/projects/weather-app.jpg"
+            data-live=""
+            data-github="https://github.com/Dulanga917/weather-app"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/weather-app.jpg" alt="Weather App preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>Weather App</h3>
+              <p>Weather client powered by the OpenWeatherMap API with a clean, simple UI.</p>
+              <div class="tag-row">
+                <span class="tag">API</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917/weather-app" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- House Price Prediction -->
+          <article
+            class="project-card glass reveal reveal-delay-2"
+            tabindex="0"
+            role="button"
+            data-category="ai"
+            data-title="House Price Prediction"
+            data-description="Python ML project predicting house prices from structured features."
+            data-details="Python machine-learning project that predicts house prices from structured input features — exploratory analysis and model training workflow."
+            data-tags="Python,ML,Prediction"
+            data-image="images/projects/house-prediction.jpg"
+            data-live=""
+            data-github="https://github.com/Dulanga917/house-prediction"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/house-prediction.jpg" alt="House Price Prediction preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>House Price Prediction</h3>
+              <p>Python ML project for predicting house prices from structured features.</p>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">ML</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917/house-prediction" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Selenium -->
+          <article
+            class="project-card glass reveal"
+            tabindex="0"
+            role="button"
+            data-category="web"
+            data-title="Selenium"
+            data-description="Browser automation and testing scripts with Selenium."
+            data-details="Selenium-based automation and testing toolkit for browser workflows — not a project-management product. Useful for regression checks and scripted UI interactions."
+            data-tags="Selenium,Testing,Automation"
+            data-image="images/projects/selenium.jpg"
+            data-live=""
+            data-github="https://github.com/Dulanga917/Selenium"
+          >
+            <div class="project-thumb">
+              <img src="images/projects/selenium.jpg" alt="Selenium automation preview" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-body">
+              <h3>Selenium</h3>
+              <p>Browser automation and testing scripts — not a project-management tool.</p>
+              <div class="tag-row">
+                <span class="tag">Selenium</span>
+                <span class="tag">Testing</span>
+                <span class="tag">Automation</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm btn-ghost" href="https://github.com/Dulanga917/Selenium" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2024 Dulanga Aththanayake. All rights reserved.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </div>
+    <!-- Project details modal -->
+    <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-backdrop" tabindex="-1"></div>
+      <div class="modal-dialog glass">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <img id="modal-img" src="" alt="">
+        <div class="modal-content">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <div class="tag-row" id="modal-tags"></div>
+          <div class="modal-links">
+            <a id="modal-live" class="btn btn-sm btn-primary" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a id="modal-github" class="btn btn-sm btn-ghost" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
         </div>
-    </footer>
+      </div>
+    </div>
 
-    <script src="js/script.js"></script>
+    <!-- ========== 6. Certifications & Education ========== -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Certifications &amp; Education</h2>
+        </div>
+
+        <div class="cred-grid">
+          <article class="cred-card glass reveal">
+            <div class="cred-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+            <div>
+              <h3>Aviatrix Certified Engineer</h3>
+              <p>Multicloud Network Associate</p>
+            </div>
+          </article>
+
+          <article class="cred-card glass reveal reveal-delay-1">
+            <div class="cred-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <h3>BSc (Hons) Information Technology</h3>
+              <p>Horizon Campus, Sri Lanka — Final year</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. Contact ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's talk</h2>
+          <p class="section-lead">Open to internships, freelance work, and collaboration.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-panel glass reveal">
+            <h3>Reach me directly</h3>
+            <p>Prefer chat or email? Use any of these — I usually reply within a day or two.</p>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="mailto:amsdulanga@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+              <a class="btn btn-secondary" href="https://wa.me/94766424917" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/dulanga-aththanayake-20aa0236b/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+            </div>
+          </aside>
+
+          <!--
+            TODO: Replace FORMSPREE_ENDPOINT in js/main.js with your Formspree form ID
+            (https://formspree.io/f/xxxxxxxx), or wire EmailJS public key / service / template IDs.
+          -->
+          <form class="contact-form glass reveal reveal-delay-1" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your name">
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me a bit more…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 8. Footer ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Dulanga Aththanayake. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
