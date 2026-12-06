@@ -20,8 +20,8 @@ No build step. Open `index.html` locally or push to the `main` branch for GitHub
 
 ## Setup checklist
 
-1. Replace placeholder images under `images/projects/` (see `images/projects/README.md`).
-2. Add `cv.pdf` at the repo root.
+1. Replace placeholder images under `images/projects/` with real screenshots (see `images/projects/README.md`).
+2. Replace root `cv.pdf` with your full CV (a short placeholder PDF is included).
 3. Set the Formspree endpoint (or EmailJS keys) in `js/main.js` — search for `TODO_REPLACE_ME`.
 
 ## License
