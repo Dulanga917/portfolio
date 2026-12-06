@@ -1,0 +1,6 @@
+
+# Local tooling / caches (never ship)
+*.whl
+__pycache__/
+.playwright/
+/tmp/
