@@ -18,8 +18,9 @@
 
   function getPreferredTheme() {
     const saved = localStorage.getItem(THEME_KEY);
+    // Dark is the designed default; only override when the visitor has chosen before.
     if (saved === 'light' || saved === 'dark') return saved;
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    return 'dark';
   }
 
   function applyTheme(theme) {
