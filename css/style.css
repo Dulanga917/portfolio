@@ -48,19 +48,43 @@
 }
 
 [data-theme='light'] {
-  --bg: #f4f7fc;
+  --bg: #f7f9fc;
   --bg-elevated: #ffffff;
-  --bg-section: #eef2f9;
-  --surface: rgba(15, 23, 42, 0.03);
-  --surface-strong: rgba(15, 23, 42, 0.06);
-  --border: rgba(15, 23, 42, 0.1);
+  --bg-section: #eef3fa;
+  --surface: #ffffff;
+  --surface-strong: #ffffff;
+  --border: rgba(15, 23, 42, 0.08);
   --text: #0f172a;
   --text-muted: #475569;
   --text-soft: #64748b;
-  --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
-  --shadow-soft: 0 4px 14px rgba(15, 23, 42, 0.06);
-  --nav-bg: rgba(244, 247, 252, 0.82);
-  --accent-soft: rgba(59, 130, 246, 0.12);
+  --shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  --shadow-soft: 0 4px 12px rgba(15, 23, 42, 0.04);
+  --nav-bg: rgba(247, 249, 252, 0.9);
+  --accent-soft: rgba(59, 130, 246, 0.1);
+  --glass: blur(0px);
+}
+
+[data-theme='light'] body {
+  background-image:
+    radial-gradient(ellipse 70% 45% at 8% -8%, rgba(59, 130, 246, 0.1), transparent 55%),
+    radial-gradient(ellipse 55% 35% at 92% 0%, rgba(139, 92, 246, 0.08), transparent 50%);
+}
+
+[data-theme='light'] .glass {
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+[data-theme='light'] .project-thumb {
+  background: #e2e8f0;
+}
+
+[data-theme='light'] .btn-primary {
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.25);
+}
+
+[data-theme='light'] .btn-primary:hover {
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
 }
 
 /* ---------- Reset ---------- */
@@ -152,7 +176,7 @@ button {
 
 .section-header {
   text-align: center;
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-5);
   max-width: 640px;
   margin-inline: auto;
 }
@@ -168,10 +192,11 @@ button {
 }
 
 .section-title {
-  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  margin-bottom: var(--space-2);
+  margin-bottom: 10px;
+  line-height: 1.25;
 }
 
 .section-lead {
@@ -210,11 +235,11 @@ button {
 .btn-primary {
   background: var(--accent-gradient);
   color: #fff;
-  box-shadow: 0 8px 22px rgba(59, 130, 246, 0.35);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.28);
 }
 
 .btn-primary:hover {
-  box-shadow: 0 12px 28px rgba(139, 92, 246, 0.4);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
 }
 
 .btn-secondary {
@@ -486,13 +511,13 @@ button {
 .hero-photo::before {
   content: '';
   position: absolute;
-  inset: -12px;
+  inset: -8px;
   border-radius: 50%;
   background: var(--accent-gradient);
-  opacity: 0.55;
-  filter: blur(2px);
+  opacity: 0.35;
+  filter: blur(8px);
   z-index: 0;
-  animation: pulse 4s ease-in-out infinite;
+  animation: pulse 5s ease-in-out infinite;
 }
 
 .hero-photo img {
@@ -509,9 +534,9 @@ button {
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: var(--space-4);
-  align-items: stretch;
+  grid-template-columns: 1.35fr 1fr;
+  gap: var(--space-3);
+  align-items: start;
 }
 
 .about-copy {
@@ -554,8 +579,22 @@ button {
 /* ---------- Skills ---------- */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--space-3);
+  align-items: start;
+}
+
+.skills-grid .skill-card {
+  grid-column: span 2;
+}
+
+/* Center the last two cards under a 3-column row */
+.skills-grid .skill-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.skills-grid .skill-card:nth-child(5) {
+  grid-column: 4 / span 2;
 }
 
 .skill-card {
@@ -564,7 +603,7 @@ button {
 }
 
 .skill-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
   box-shadow: var(--shadow);
 }
 
@@ -605,7 +644,7 @@ button {
 /* ---------- Experience timeline ---------- */
 .timeline {
   position: relative;
-  max-width: 800px;
+  max-width: 920px;
   margin-inline: auto;
   display: grid;
   gap: var(--space-3);
@@ -700,8 +739,9 @@ button {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-3);
+  align-items: stretch;
 }
 
 .project-card {
@@ -710,11 +750,18 @@ button {
   transition: transform var(--transition), box-shadow var(--transition);
   display: flex;
   flex-direction: column;
+  height: 100%;
+  min-height: 0;
 }
 
 .project-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-6px);
   box-shadow: var(--shadow);
+}
+
+/* Center a lone card in the last row of a 3-column grid */
+.project-card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
 }
 
 .project-card[hidden],
@@ -744,21 +791,25 @@ button {
   padding: var(--space-3);
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: 12px;
   flex: 1;
 }
 
 .project-body h3 {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  min-height: 0;
 }
 
 .project-body p {
   color: var(--text-muted);
   font-size: 0.9rem;
+  line-height: 1.55;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  min-height: 2.8em;
 }
 
 .tag-row {
@@ -786,6 +837,13 @@ button {
   flex-wrap: wrap;
   gap: var(--space-1);
   margin-top: auto;
+  padding-top: 4px;
+  min-height: 40px;
+  align-items: center;
+}
+
+.project-actions .btn {
+  box-shadow: none;
 }
 
 /* ---------- Modal ---------- */
@@ -815,21 +873,25 @@ button {
 
 .modal-dialog {
   position: relative;
-  width: min(720px, 100%);
-  max-height: min(90vh, 900px);
+  width: min(680px, 100%);
+  max-height: min(88vh, 820px);
   overflow: auto;
   padding: 0;
   z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 .modal-dialog img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
+  max-height: 240px;
   object-fit: cover;
+  object-position: center;
 }
 
 .modal-content {
-  padding: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-4);
 }
 
 .modal-content h3 {
@@ -907,8 +969,9 @@ button {
 /* ---------- Contact ---------- */
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: var(--space-4);
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-3);
+  align-items: start;
 }
 
 .contact-panel {
@@ -927,8 +990,13 @@ button {
 
 .contact-buttons {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: var(--space-1);
+}
+
+.contact-buttons .btn {
+  width: 100%;
+  justify-content: flex-start;
 }
 
 .contact-form {
@@ -1015,16 +1083,16 @@ button {
 /* ---------- Back to top ---------- */
 .back-to-top {
   position: fixed;
-  right: 20px;
-  bottom: 20px;
-  width: 48px;
-  height: 48px;
+  right: 16px;
+  bottom: 16px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   background: var(--accent-gradient);
   color: #fff;
   display: grid;
   place-items: center;
-  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
   opacity: 0;
   visibility: hidden;
   transform: translateY(12px);
@@ -1075,11 +1143,55 @@ button {
   }
 }
 
+@media (max-width: 1100px) and (min-width: 901px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-grid .skill-card,
+  .skills-grid .skill-card:nth-child(4),
+  .skills-grid .skill-card:nth-child(5) {
+    grid-column: auto / span 1;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
+  /* In 2-col grids, center a trailing odd card */
+  .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: calc(50% - var(--space-3) / 2);
+    justify-self: center;
+    width: 100%;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .about-grid,
-  .contact-grid {
+  .contact-grid,
+  .skills-grid,
+  .projects-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skills-grid .skill-card,
+  .skills-grid .skill-card:nth-child(4),
+  .skills-grid .skill-card:nth-child(5) {
+    grid-column: auto / span 1;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-body h3 {
+    min-height: 0;
   }
 
   .hero-photo {
@@ -1106,6 +1218,28 @@ button {
 }
 
 @media (max-width: 768px) {
+  .back-to-top {
+    width: 40px;
+    height: 40px;
+    right: 10px;
+    bottom: 10px;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.28);
+  }
+
+  .back-to-top.visible {
+    opacity: 0.72;
+  }
+
+  .back-to-top:hover,
+  .back-to-top:focus-visible {
+    opacity: 1;
+  }
+
+  /* Avoid a lone centered card colliding with 1-col layout */
+  .project-card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
   .hamburger {
     display: flex;
   }

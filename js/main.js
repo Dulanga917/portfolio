@@ -208,20 +208,18 @@
       modalTags.innerHTML = tags.map((t) => `<span class="tag">${t}</span>`).join('');
     }
     if (modalLive) {
-      if (live) {
-        modalLive.href = live;
-        modalLive.hidden = false;
-      } else {
-        modalLive.hidden = true;
-      }
+      const hasLive = Boolean(live && live !== '#');
+      modalLive.href = hasLive ? live : '#';
+      modalLive.hidden = !hasLive;
+      modalLive.style.display = hasLive ? '' : 'none';
+      modalLive.setAttribute('aria-hidden', hasLive ? 'false' : 'true');
     }
     if (modalGithub) {
-      if (github) {
-        modalGithub.href = github;
-        modalGithub.hidden = false;
-      } else {
-        modalGithub.hidden = true;
-      }
+      const hasGithub = Boolean(github && github !== '#');
+      modalGithub.href = hasGithub ? github : '#';
+      modalGithub.hidden = !hasGithub;
+      modalGithub.style.display = hasGithub ? '' : 'none';
+      modalGithub.setAttribute('aria-hidden', hasGithub ? 'false' : 'true');
     }
 
     modal.classList.add('open');
@@ -240,6 +238,10 @@
   projectCards.forEach((card) => {
     card.addEventListener('click', (e) => {
       if (e.target.closest('a')) return;
+      openModal(card);
+    });
+    card.querySelector('.project-details-btn')?.addEventListener('click', (e) => {
+      e.stopPropagation();
       openModal(card);
     });
     card.addEventListener('keydown', (e) => {
